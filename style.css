@@ -1125,10 +1125,23 @@ body{
   margin: 0;
 }
 
-.funding-logos img{
+/* Logos share one row height; each image height is tuned so they read
+   at the same visual size despite very different aspect ratios. */
+.funding-logos a{
+  display: flex;
+  align-items: center;
   height: 100px;
+  margin: 0;
+  --logo-h: 100px;
+}
+.funding-logos .funding-logo.dfg{ --logo-h: 58px; }
+.funding-logos .funding-logo.mcqst{ --logo-h: 80px; }
+.funding-logos .funding-logo.sprind{ --logo-h: 76px; }
+
+.funding-logos img{
+  height: var(--logo-h);
   width: auto;
-  max-width: min(500px, calc(100vw - 40px));
+  max-width: calc(100vw - 40px);
   object-fit: contain;
   opacity: 1;
   filter: none;
@@ -1136,16 +1149,33 @@ body{
 
 @media (max-width: 600px){
   .funding-logos{
-    gap: 28px;
+    gap: 24px;
   }
-
-  .funding-logos img{
-    height: 82px;
+  .funding-logos a{
+    height: 70px;
+    --logo-h: 70px;
   }
+  .funding-logos .funding-logo.dfg{ --logo-h: 40px; }
+  .funding-logos .funding-logo.mcqst{ --logo-h: 56px; }
+  .funding-logos .funding-logo.sprind{ --logo-h: 53px; }
 }
 
 .funding-logos a:hover img{
   opacity: 1;
+}
+
+/* ---------- ALUMNI ---------- */
+.alumni{
+  margin-top: 32px;
+}
+.alumni h3{
+  margin: 0 0 10px 0;
+}
+.alumni ul{
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+  line-height: 1.6;
 }
 
 @media (max-width: 900px){
