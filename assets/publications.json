@@ -1,5 +1,28 @@
 [
   {
+    "title": "Optically detected and radio wave-controlled spin chemistry in flavoproteins",
+    "authors": [
+      "Kun Meng",
+      "Linyan Nie",
+      "Johannes Berger",
+      "Nick R. von Grafenstein",
+      "Stefan Weber",
+      "Lars-Oliver Essen",
+      "Roberto Rizzato",
+      "Christopher Einholz",
+      "Erik Schleicher",
+      "Dominik Bucher"
+    ],
+    "year": 2026,
+    "date": "2026-05-29",
+    "venue": "Nature Biotechnology",
+    "type": "article",
+    "links": {
+      "doi": "10.1038/s41587-026-03158-5",
+      "url": "https://doi.org/10.1038/s41587-026-03158-5"
+    }
+  },
+  {
     "title": "Coherent Control of Nanoscale Nuclear Spin Ensembles in the Spin Noise Regime",
     "authors": [
       "Ana Martin",
@@ -251,7 +274,7 @@
       "Johannes D. Bartl",
       "Ian D. Sharp",
       "Roberto Rizzato",
-      "Dominik B. Bucher"
+      "Dominik Bucher"
     ],
     "year": 2022,
     "date": "2022-01-26",
